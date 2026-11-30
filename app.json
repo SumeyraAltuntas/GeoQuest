@@ -6,7 +6,7 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -14,10 +14,11 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.geoquest.app",
+      "bundleIdentifier": "com.smyrltnts.geoquest",
       "buildNumber": "1",
       "infoPlist": {
-        "CFBundleDisplayName": "GeoQuest"
+        "CFBundleDisplayName": "GeoQuest",
+        "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
@@ -25,7 +26,7 @@
         "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#1a6b6a"
       },
-      "package": "com.geoquest.app",
+      "package": "com.smyrltnts.geoquest",
       "versionCode": 1
     },
     "web": {
@@ -41,7 +42,6 @@
       }
     },
     "owner": "smyrltnts",
-    "description": "Test your geography knowledge with fun quizzes about capitals, mountains, and rivers. Learn and explore the world!",
-    "privacyPolicyUrl": "https://github.com/SumeyraAltuntas/GeoQuest/blob/master/privacy-policy.html"
+    "description": "Test your geography knowledge with fun quizzes about capitals, mountains, and rivers. Learn and explore the world!"
   }
 }
