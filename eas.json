@@ -12,7 +12,13 @@
       "distribution": "internal"
     },
     "production": {
-      "autoIncrement": true
+      "autoIncrement": true,
+      "cache": {
+        "key": "v2"
+      },
+      "env": {
+        "EXPO_IMAGE_UTILS_NO_SHARP": "1"
+      }
     }
   },
   "submit": {
